@@ -1,4 +1,4 @@
-# CLAUDE.md — epub-and-vtt-to-llm
+# CLAUDE.md — epub-vtt-finetune
 
 ## Overview
 Pipeline for training and inferring LLMs from ePub books and VTT subtitle files. Extracts, preprocesses, and feeds textual content into language model fine-tuning workflows.

@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="epub-and-vtt-to-llm" width="900"/>
+  <img src="docs/images/banner.svg" alt="epub-vtt-finetune" width="900"/>
 </p>
 
-<h1 align="center">epub-and-vtt-to-llm</h1>
+<h1 align="center">epub-vtt-finetune</h1>
 
 <p align="center">
   Given .epub and .vtt files, train and infer a new LLM.
 </p>
 
-<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/epub-and-vtt-to-llm" alt="License"></a></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/epub-vtt-finetune" alt="License"></a></p>
 
 ---
 
